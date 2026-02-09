@@ -4,6 +4,7 @@ This project reads messages from a JSONL file (`orders.jsonl`), validates them, 
 
 
 ## Project Structure
+```text
 src/
 └── main/
     ├── java/
@@ -20,12 +21,13 @@ src/
     │               │   ├── Order.java                     # Main message entity
     │               │   └── DlqMessage.java                # DLQ message entity
     │               └── service/
-    │                   ├── MessageProducerService.java    #  Service for sending orders to Kafka
+    │                   ├── MessageProducerService.java    # Service for sending orders to Kafka
     │                   └── OrderValidator.java            # Validates messages; invalid messages go to DLQ
     │               ├── DemoApplication.java               # Spring Boot application entry point
     │               └── MainProducer.java                  # Reads orders.jsonl and produces messages to Kafka
     └── resources/
         └── orders.jsonl        # JSON file containing messages to process
+```
 
 
 ## Project Info
