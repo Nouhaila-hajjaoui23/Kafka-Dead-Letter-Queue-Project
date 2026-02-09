@@ -31,10 +31,10 @@ src/
 
 
 ## Project Info
-Group ID: com.tp8
-Artifact ID: demo
-Version: 0.0.1-SNAPSHOT
-Description: Demo project for Spring Boot with Kafka
+- Group ID: com.tp8
+- Artifact ID: demo
+- Version: 0.0.1-SNAPSHOT
+- Description: Demo project for Spring Boot with Kafka
 
 
 ## Features
@@ -48,45 +48,48 @@ Description: Demo project for Spring Boot with Kafka
 
 
 ## Requirements
-Java 17+
-Maven 3.6+
-Apache Kafka 3.8.1 (locally)
-Spring Boot 3.4.2
+- Java 17+
+- Maven 3.6+
+- Apache Kafka 3.8.1 (locally)
+- Spring Boot 3.4.2
 
 
 ## Getting Started
 1.Clone the repository
+```text
 git clone https://github.com/Nouhaila-hajjaoui23/Kafka-Dead-Letter-Queue-Project.git
 cd Kafka-Dead-Letter-Queue-Project
-
+```
 2.Build the project
+```text
 mvn clean install
-
+```
 3.Start Kafka (Either locally or via Docker).
-Ensure default topics exist or let TopicCreator auto-create them.
-Default topic names are configured in KafkaConfig.
+- Ensure default topics exist or let TopicCreator auto-create them.
+- Default topic names are configured in KafkaConfig.
 
 4.Run the application
+```text
 mvn spring-boot:run
-
+```
 5.Process messages from JSON
-MessageProducerService automatically reads messages from the JSON file and sends them to Kafka.
-OrderValidator applies validation rules: valid messages go to MainConsumer, invalid messages are routed to DLQ.
+- MessageProducerService automatically reads messages from the JSON file and sends them to Kafka.
+- OrderValidator applies validation rules: valid messages go to MainConsumer, invalid messages are routed to DLQ.
 
 6.Check consumers
-MainConsumer processes valid messages.
-DlqConsumer processes invalid messages from the DLQ.
+- MainConsumer processes valid messages.
+- DlqConsumer processes invalid messages from the DLQ.
 
 
 ## Notes
-Demonstrates file-based message ingestion with Kafka DLQ.
-Ensures no messages are lost, even if validation fails.
-Suitable as a reference implementation for Spring Boot + Kafka DLQ projects.
+- Demonstrates file-based message ingestion with Kafka DLQ.
+- Ensures no messages are lost, even if validation fails.
+- Suitable as a reference implementation for Spring Boot + Kafka DLQ projects.
 
 
 ## References
-Spring Boot Kafka Documentation
-Kafka Dead Letter Queue Pattern Explained
+1.Spring Boot Kafka Documentation
+2.Kafka Dead Letter Queue Pattern Explained
 
 
 ## Author
