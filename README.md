@@ -1,5 +1,5 @@
 *Kafka Dead Letter Queue (DLQ) Project*
-A **Spring Boot** demo project illustrating **Kafka messaging** with a **Dead Letter Queue (DLQ)** pattern.  
+- A **Spring Boot** demo project illustrating **Kafka messaging** with a **Dead Letter Queue (DLQ)** pattern.  
 This project reads messages from a JSONL file (`orders.jsonl`), validates them, and automatically routes invalid messages to a DLQ.
 
 
